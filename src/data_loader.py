@@ -1,26 +1,50 @@
+from pathlib import Path
+
 import pandas as pd
 from sklearn.utils import resample
 
-def load_confirmed_data(filepath='data/confirmed.csv'):
-    # Loading ignoring lines that begin with #
-    confirmed_df = pd.read_csv(filepath, comment='#', delimiter='\t')
-    
-    def remove_missing(f, df):
-        count = len(df[df[f].isnull()])
-        if count/len(df) > 0.4:
-            return True
-        return False
 
-    missing_values = [x for x in confirmed_df.columns if remove_missing(x, confirmed_df)]
-    confirmed_df_filtered = confirmed_df.drop(missing_values, axis=1)
-    confirmed_df_filtered = confirmed_df_filtered[confirmed_df_filtered['default_flag'] != 0]
-    
-    return confirmed_df_filtered
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+DATA_DIR = PROJECT_ROOT / "data"
+DEFAULT_CONFIRMED_PATH = DATA_DIR / "confirmed.csv"
+DEFAULT_CATALOG_PATH = DATA_DIR / "phl_exoplanet_catalog_2019.csv"
 
-def load_catalog_data(filepath='data/phl_exoplanet_catalog_2019.csv'):
-    return pd.read_csv(filepath)
+
+def _resolve_data_path(filepath):
+    path = Path(filepath)
+    if path.is_absolute():
+        return path
+    return PROJECT_ROOT / path
+
+
+def _drop_sparse_columns(df, missing_threshold=0.4):
+    missing_ratio = df.isna().mean()
+    return df.drop(columns=missing_ratio[missing_ratio > missing_threshold].index)
+
+
+def _require_columns(df, columns, dataset_name):
+    missing = [column for column in columns if column not in df.columns]
+    if missing:
+        missing_list = ", ".join(missing)
+        raise ValueError(f"{dataset_name} is missing required column(s): {missing_list}")
+
+
+def load_confirmed_data(filepath=DEFAULT_CONFIRMED_PATH):
+    confirmed_df = pd.read_csv(_resolve_data_path(filepath), comment="#")
+    _require_columns(confirmed_df, ["default_flag"], "NASA confirmed planets data")
+
+    default_parameters = confirmed_df[confirmed_df["default_flag"] == 1].copy()
+    return _drop_sparse_columns(default_parameters)
+
+
+def load_catalog_data(filepath=DEFAULT_CATALOG_PATH):
+    catalog_df = pd.read_csv(_resolve_data_path(filepath))
+    _require_columns(catalog_df, ["P_HABITABLE"], "PHL exoplanet catalog")
+    return catalog_df
 
 def balance_dataset(df, target_col='P_HABITABLE', random_state=12345):
+    _require_columns(df, [target_col], "dataset to balance")
+
     no = df[df[target_col] == 0]
     yes_cons = df[df[target_col] == 1]
     yes_opti = df[df[target_col] == 2]

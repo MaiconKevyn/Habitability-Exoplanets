@@ -52,12 +52,14 @@ The codebase originated as an exploratory notebook and was reorganized into modu
 
 ## Features
 - **Modular data loading** with separate loaders for the main PHL catalog and an auxiliary NASA Exoplanet Archive export.
+- **Validated data ingestion** for required catalog columns and source-specific parsing.
 - **Oversampling-based class balancing** of `P_HABITABLE` to reduce the visual dominance of the majority class.
 - **Habitability distribution plots** before and after resampling.
 - **Detection-method heatmap over time** to inspect the historical growth of major observational techniques.
 - **Habitability vs detection-method plots** focused on `Transit` and `Radial Velocity`.
 - **Habitability vs stellar spectral type plots** to inspect concentration patterns across F, G, K, and M host stars.
 - **Interactive scatter plots** comparing `P_ESI` against selected planetary parameters.
+- **Testable plotting functions** that can display figures interactively or return figure objects for reproducible reporting.
 
 ## Architecture
 ```text
@@ -104,6 +106,10 @@ Habitability-Exoplanets/
 │   ├── data_loader.py                   # Data loading and oversampling logic
 │   ├── visualizations.py                # Plotting functions
 │   └── main.py                          # Main analysis entry point
+├── tests/
+│   ├── test_data_loader.py              # Loader and balancing checks
+│   └── test_visualizations.py           # Figure-generation checks
+├── GOAL.md                              # Research direction and next steps
 ├── requirements.txt                     # Project dependencies
 ├── LICENSE                              # MIT license
 └── README.md                            # This file
@@ -153,6 +159,12 @@ The script:
 - plots the original `P_HABITABLE` distribution
 - oversamples minority classes
 - generates the exploratory visualizations defined by the project
+
+Run the validation suite:
+
+```bash
+python3 -m unittest discover
+```
 
 ## Usage
 ### Expected Outputs
