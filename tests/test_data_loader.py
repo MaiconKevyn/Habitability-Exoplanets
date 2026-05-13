@@ -30,7 +30,10 @@ class DataLoaderTests(unittest.TestCase):
 
         balanced = balance_dataset(df)
 
-        self.assertEqual({0: 3993, 1: 3993, 2: 3993}, balanced["P_HABITABLE"].value_counts().sort_index().to_dict())
+        self.assertEqual(
+            {0: 3993, 1: 3993, 2: 3993},
+            balanced["P_HABITABLE"].value_counts().sort_index().to_dict(),
+        )
 
 
 if __name__ == "__main__":

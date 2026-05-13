@@ -1,0 +1,6 @@
+metrics:
+  bond_albedo_default: 0.3
+  redistribution_assumption: full
+  tsm:
+    reference: Kempton et al. 2018
+    require_measured_mass: false

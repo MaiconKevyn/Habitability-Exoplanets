@@ -1,0 +1,68 @@
+{
+  "figures": [
+    "/home/maiconkevyn/PycharmProjects/Habitability-Exoplanets/reports/figures/candidate_funnel.png",
+    "/home/maiconkevyn/PycharmProjects/Habitability-Exoplanets/reports/figures/feature_importance.png",
+    "/home/maiconkevyn/PycharmProjects/Habitability-Exoplanets/reports/figures/habitability_distribution.png",
+    "/home/maiconkevyn/PycharmProjects/Habitability-Exoplanets/reports/figures/missingness_heatmap.png",
+    "/home/maiconkevyn/PycharmProjects/Habitability-Exoplanets/reports/figures/model_comparison.png",
+    "/home/maiconkevyn/PycharmProjects/Habitability-Exoplanets/reports/figures/phl_missingness_heatmap.png",
+    "/home/maiconkevyn/PycharmProjects/Habitability-Exoplanets/reports/figures/ranking_sensitivity.png",
+    "/home/maiconkevyn/PycharmProjects/Habitability-Exoplanets/reports/figures/score_uncertainty_top20.png"
+  ],
+  "outputs": [
+    {
+      "checksum_sha256": "ec6845d1e789de73870952aa2b48b3efd4242ed18aaaedea7da4bd53bf06f914",
+      "exists": true,
+      "path": "/home/maiconkevyn/PycharmProjects/Habitability-Exoplanets/data/processed/targets_v0.1.parquet"
+    },
+    {
+      "checksum_sha256": "e1f7b11db3e0f8996e55cd47b7def8b7db6ccd78b10b563477a2e37dbfc0b5b0",
+      "exists": true,
+      "path": "/home/maiconkevyn/PycharmProjects/Habitability-Exoplanets/data/processed/targets_v0.1.csv"
+    },
+    {
+      "checksum_sha256": "e1f7b11db3e0f8996e55cd47b7def8b7db6ccd78b10b563477a2e37dbfc0b5b0",
+      "exists": true,
+      "path": "/home/maiconkevyn/PycharmProjects/Habitability-Exoplanets/reports/ranked_targets_v0.1.csv"
+    },
+    {
+      "checksum_sha256": "4ea7bb09d688dd60155bacd314c6ba76c16d92010d59f3141613283af59fb8b8",
+      "exists": true,
+      "path": "/home/maiconkevyn/PycharmProjects/Habitability-Exoplanets/reports/summary_v0.1.md"
+    },
+    {
+      "checksum_sha256": "25fa861e1f2d1c7aefc32b925e47db930caa80508e81e15a8f503682dc565135",
+      "exists": true,
+      "path": "/home/maiconkevyn/PycharmProjects/Habitability-Exoplanets/reports/top20_target_cards.md"
+    },
+    {
+      "checksum_sha256": "cb4cf511dbdd3fe9e99115ca7954ce6a7a58d8f9c0c540914f7d148366d3e9c1",
+      "exists": true,
+      "path": "/home/maiconkevyn/PycharmProjects/Habitability-Exoplanets/reports/ml_baselines.md"
+    },
+    {
+      "checksum_sha256": "72ea1abb178e019a3b4259155b91288c863f05a7fbbe971c1f357d0ca6fe92d4",
+      "exists": true,
+      "path": "/home/maiconkevyn/PycharmProjects/Habitability-Exoplanets/reports/explainability.md"
+    },
+    {
+      "checksum_sha256": "54dfa75aae72c0f4b941987a769a4556b5083ea385be69552653c4f2d7754d68",
+      "exists": true,
+      "path": "/home/maiconkevyn/PycharmProjects/Habitability-Exoplanets/reports/uncertainty_analysis.md"
+    },
+    {
+      "checksum_sha256": "80d11667ca7ffa84814c02066600ae3aa2682184c67899bc4e4863027a4f295e",
+      "exists": true,
+      "path": "/home/maiconkevyn/PycharmProjects/Habitability-Exoplanets/reports/dashboard_screenshot.png"
+    },
+    {
+      "checksum_sha256": "24a9063db826a30cf025b2c5553a6ba1c4daac294d7a23f20d291c5df41e7b5a",
+      "exists": true,
+      "path": "paper/preprint_draft.md"
+    }
+  ],
+  "raw_cache_files": [
+    "/home/maiconkevyn/PycharmProjects/Habitability-Exoplanets/data/raw/nea/pscomppars_20260512T233511Z.parquet"
+  ],
+  "schema_version": "0.1"
+}

@@ -1,6 +1,13 @@
-pandas
-numpy
+astropy
+astroquery
 matplotlib
-seaborn
+numpy
+pandas
 plotly
+pyarrow
+pydantic
+pyvo
+pyyaml
 scikit-learn
+seaborn
+streamlit

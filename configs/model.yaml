@@ -1,0 +1,7 @@
+models:
+  random_state: 12345
+  split_group: hostname
+  baselines:
+    - logistic_regression
+    - random_forest
+    - gradient_boosting

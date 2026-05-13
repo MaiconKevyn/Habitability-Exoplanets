@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "astrobio-targets"
+version = "0.1.0"
+description = "Reproducible target-prioritization toolkit for potentially temperate M/K-star exoplanets."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "AstroBio Target Intelligence contributors" }]
+keywords = ["exoplanets", "astrobiology", "target-prioritization", "reproducibility"]
+dependencies = [
+    "astropy>=6.0",
+    "astroquery>=0.4.7",
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "pydantic>=2.7",
+    "pyarrow>=15.0",
+    "pyvo>=1.5",
+    "pyyaml>=6.0",
+    "scikit-learn>=1.4",
+    "streamlit>=1.35",
+]
+
+[project.optional-dependencies]
+dev = [
+    "mypy>=1.10",
+    "pytest>=8.2",
+    "ruff>=0.6",
+    "types-PyYAML>=6.0",
+]
+
+[project.scripts]
+astrobio-targets = "astrobio_targets.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["astrobio_targets*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["B", "E", "F", "I", "UP"]
+
+[tool.mypy]
+python_version = "3.11"
+packages = ["astrobio_targets"]
+ignore_missing_imports = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+warn_unused_configs = true

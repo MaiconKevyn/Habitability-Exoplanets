@@ -1,0 +1,238 @@
+pl_name,hostname,hwc_conservative_match,hwc_optimistic_match
+Teegarden's Star b,Teegarden's Star,True,True
+Ross 128 b,Ross 128,False,False
+Proxima Cen b,Proxima Cen,True,True
+GJ 273 b,GJ 273,True,True
+GJ 1061 c,GJ 1061,True,True
+GJ 887 d,GJ 887,False,False
+Wolf 1061 c,Wolf 1061,True,True
+GJ 887 c,GJ 887,False,False
+GJ 1002 b,GJ 1002,False,False
+GJ 1061 d,GJ 1061,True,True
+L 98-59 f,L 98-59,False,False
+Teegarden's Star c,Teegarden's Star,True,True
+Proxima Cen d,Proxima Cen,False,False
+HN Lib b,HN Lib,False,False
+GJ 581 c,GJ 581,False,False
+TOI-4336 A b,TOI-4336 A,False,False
+GJ 251 c,GJ 251,False,False
+Ross 508 b,Ross 508,False,False
+GJ 625 b,GJ 625,False,False
+G 261-6 b,G 261-6,False,False
+Wolf 1069 b,Wolf 1069,False,False
+TOI-7166 b,TOI-7166,False,False
+TOI-6002 b,TOI-6002,False,False
+GJ 1132 c,GJ 1132,False,False
+TRAPPIST-1 d,TRAPPIST-1,True,True
+TOI-2094 b,TOI-2094,False,False
+K2-3 d,K2-3,False,True
+TOI-715 b,TOI-715,False,False
+TOI-1266 d,TOI-1266,False,False
+GJ 3929 c,GJ 3929,False,False
+TRAPPIST-1 e,TRAPPIST-1,True,True
+GJ 1002 c,GJ 1002,False,False
+GJ 536 c,GJ 536,False,False
+TOI-1468 c,TOI-1468,False,False
+GJ 687 b,GJ 687,False,False
+TOI-700 d,TOI-700,False,False
+TOI-1452 b,TOI-1452,False,False
+LHS 1140 b,LHS 1140,True,True
+Gliese 12 b,Gliese 12,False,False
+GJ 357 d,GJ 357,True,True
+K2-18 b,K2-18,False,True
+GJ 3998 d,GJ 3998,False,False
+TRAPPIST-1 f,TRAPPIST-1,True,True
+K2-133 e,K2-133,False,False
+K2-72 e,K2-72,True,True
+GJ 367 d,GJ 367,False,False
+Kepler-296 e,Kepler-296,False,True
+LHS 1903 e,LHS 1903,False,False
+TOI-2257 b,TOI-2257,False,False
+GJ 163 c,GJ 163,False,True
+K2-155 d,K2-155,False,False
+Kepler-1652 b,Kepler-1652,True,True
+TOI-178 f,TOI-178,False,False
+TOI-700 e,TOI-700,False,False
+TRAPPIST-1 g,TRAPPIST-1,True,True
+GJ 433 d,GJ 433,False,False
+HD 219134 g,HD 219134,False,False
+TOI-2095 c,TOI-2095,False,False
+GJ 514 b,GJ 514,False,False
+LP 890-9 c,LP 890-9,False,False
+TOI-712 d,TOI-712,False,False
+Kepler-560 b,Kepler-560,False,False
+GJ 3473 c,GJ 3473,False,False
+GJ 180 b,GJ 180,False,False
+TOI-904 c,TOI-904,False,False
+Kepler-1649 c,Kepler-1649,False,False
+Kepler-296 f,Kepler-296,True,True
+GJ 422 b,GJ 422,False,False
+GJ 667 C c,GJ 667 C,True,True
+55 Cnc B c,55 Cnc B,False,False
+HD 40307 g,HD 40307,True,True
+GJ 180 c,GJ 180,False,False
+GJ 414 A b,GJ 414 A,False,False
+Kepler-1512 b,Kepler-1512,False,False
+TOI-1752 c,TOI-1752,False,False
+GJ 682 b,GJ 682,False,False
+Kepler-1410 b,Kepler-1410,False,True
+Kepler-1544 b,Kepler-1544,True,True
+K2-9 b,K2-9,False,True
+HIP 38594 b,HIP 38594,False,False
+Kepler-1229 b,Kepler-1229,True,True
+GJ 3293 d,GJ 3293,True,True
+GJ 667 C f,GJ 667 C,True,True
+HD 216520 c,HD 216520,False,False
+Kepler-438 b,Kepler-438,False,False
+Kepler-440 b,Kepler-440,False,True
+K2-72 c,K2-72,False,False
+Kepler-1649 b,Kepler-1649,False,False
+K2-332 b,K2-332,False,False
+Kepler-705 b,Kepler-705,True,True
+Kepler-138 e,Kepler-138,False,False
+GJ 96 b,GJ 96,False,False
+K2-125 b,K2-125,False,False
+Kepler-442 b,Kepler-442,True,True
+TOI-1231 b,TOI-1231,False,False
+Kepler-1540 b,Kepler-1540,True,True
+Kepler-155 c,Kepler-155,False,False
+Kepler-737 b,Kepler-737,False,False
+K2-288 B b,K2-288 B,True,True
+Kepler-283 c,Kepler-283,True,True
+HIP 107772 b,HIP 107772,False,False
+HD 180617 b,HD 180617,False,False
+TOI-2134 c,TOI-2134,False,False
+HD 147379 b,HD 147379,False,False
+HD 103949 b,HD 103949,False,False
+TOI-1224 c,TOI-1224,False,False
+Kepler-186 e,Kepler-186,False,False
+GJ 3293 b,GJ 3293,False,False
+Kepler-1455 b,Kepler-1455,False,False
+Kepler-61 b,Kepler-61,False,True
+K2-323 b,K2-323,False,False
+Kepler-445 d,Kepler-445,False,False
+HD 93083 b,HD 93083,False,False
+Kepler-186 f,Kepler-186,True,True
+GJ 667 C e,GJ 667 C,True,True
+HD 69830 d,HD 69830,False,False
+Kepler-395 c,Kepler-395,False,False
+Kepler-437 b,Kepler-437,False,False
+EPIC 201238110 b,EPIC 201238110,False,False
+Kepler-62 e,Kepler-62,False,True
+Kepler-235 e,Kepler-235,False,False
+K2-384 f,K2-384,False,False
+Kepler-1389 b,Kepler-1389,False,False
+GJ 1148 b,GJ 1148,False,False
+HIP 12961 b,HIP 12961,False,False
+Kepler-267 d,Kepler-267,False,False
+Kepler-174 d,Kepler-174,True,True
+Kepler-991 b,Kepler-991,False,False
+Kepler-26 e,Kepler-26,False,True
+GJ 876 c,GJ 876,False,False
+HIP 57274 d,HIP 57274,False,False
+Kepler-441 b,Kepler-441,False,False
+BD-11 4672 c,BD-11 4672,False,False
+Kepler-1816 b,Kepler-1816,False,False
+Kepler-62 f,Kepler-62,True,True
+TOI-1806.01,TOI-1806,False,False
+HIP 71135 b,HIP 71135,False,False
+GJ 2056 b,GJ 2056,False,False
+HD 8326 b,HD 8326,False,False
+Kepler-1341 b,Kepler-1341,False,False
+Kepler-1450 b,Kepler-1450,False,False
+HD 99492 c,HD 99492,False,False
+Kepler-1996 c,Kepler-1996,False,False
+Kepler-1653 b,Kepler-1653,True,True
+HD 192310 c,HD 192310,False,False
+Kepler-1868 b,Kepler-1868,False,False
+Kepler-1701 b,Kepler-1701,False,False
+EPIC 212737443 c,EPIC 212737443,False,False
+TOI-2088 b,TOI-2088,False,False
+Kepler-298 d,Kepler-298,False,True
+HD 45364 b,HD 45364,False,False
+Kepler-505 b,Kepler-505,False,False
+Kepler-1058 b,Kepler-1058,False,False
+Kepler-196 d,Kepler-196,False,False
+Kepler-1630 b,Kepler-1630,False,False
+Kepler-1840 b,Kepler-1840,False,False
+HD 45364 c,HD 45364,False,False
+Kepler-443 b,Kepler-443,True,True
+HD 218566 b,HD 218566,False,False
+Kepler-1086 c,Kepler-1086,False,False
+Kepler-309 c,Kepler-309,False,False
+Kepler-1362 b,Kepler-1362,False,False
+BD-06 1339 c,BD-06 1339,False,False
+Kepler-1661 b,Kepler-1661,False,False
+Kepler-436 b,Kepler-436,False,False
+GJ 876 b,GJ 876,False,False
+Kepler-1554 b,Kepler-1554,False,False
+Kepler-1593 b,Kepler-1593,False,False
+Kepler-1388 e,Kepler-1388,False,False
+BD-08 2823 c,BD-08 2823,False,False
+Kepler-1318 b,Kepler-1318,False,False
+HD 137388 b,HD 137388,False,False
+Kepler-1552 b,Kepler-1552,True,True
+Kepler-967 c,Kepler-967,False,False
+Kepler-1545 b,Kepler-1545,False,False
+HD 114386 c,HD 114386,False,False
+TOI-544 c,TOI-544,False,False
+Kepler-1539 b,Kepler-1539,False,False
+Kepler-896 b,Kepler-896,False,False
+TOI-6478 b,TOI-6478,False,False
+Kepler-1143 c,Kepler-1143,False,False
+Kepler-1881 b,Kepler-1881,False,False
+Kepler-351 d,Kepler-351,False,False
+Kepler-1097 b,Kepler-1097,False,False
+Kepler-577 b,Kepler-577,False,False
+Kepler-159 c,Kepler-159,False,False
+BD+55 362 b,BD+55 362,False,False
+Kepler-1600 b,Kepler-1600,False,False
+Kepler-1628 b,Kepler-1628,False,False
+TOI-1227 b,TOI-1227,False,False
+HIP 34222 b,HIP 34222,False,False
+HD 114783 b,HD 114783,False,False
+BD+14 4559 b,BD+14 4559,False,False
+BD+45 564 b,BD+45 564,False,False
+HD 12661 b,HD 12661,False,False
+HIP 67851 c,HIP 67851,False,False
+HD 331093 b,HD 331093,False,False
+TWA 7 b,TWA 7,False,False
+HD 128311 b,HD 128311,False,False
+HD 154391 b,HD 154391,False,False
+HD 7199 b,HD 7199,False,False
+Kepler-712 c,Kepler-712,False,False
+HD 4732 c,HD 4732,False,False
+HD 141399 d,HD 141399,False,False
+Kepler-16 b,Kepler-16,False,False
+kap CrB b,kap CrB,False,False
+HD 94834 b,HD 94834,False,False
+HIP 114933 b,HIP 114933,False,False
+HIP 8541 b,HIP 8541,False,False
+HD 38801 b,HD 38801,False,False
+HD 142245 b,HD 142245,False,False
+TOI-756 c,TOI-756,False,False
+HD 145934 b,HD 145934,False,False
+eps Ind A b,eps Ind A,False,False
+HD 128356 b,HD 128356,False,False
+HD 1605 c,HD 1605,False,False
+HD 135872 b,HD 135872,False,False
+HIP 56640 b,HIP 56640,False,False
+HIP 67537 b,HIP 67537,False,False
+K2-387 b,K2-387,False,False
+GJ 2126 b,GJ 2126,False,False
+HD 87816 c,HD 87816,False,False
+HD 20868 b,HD 20868,False,False
+nu Oph c,nu Oph,False,False
+HD 10442 b,HD 10442,False,False
+HD 191806 b,HD 191806,False,False
+HD 131496 b,HD 131496,False,False
+HD 99706 c,HD 99706,False,False
+HD 219415 b,HD 219415,False,False
+KIC 3526061 b,KIC 3526061,False,False
+TOI-4504 c,TOI-4504,False,False
+BD+49 828 b,BD+49 828,False,False
+Kepler-553 c,Kepler-553,False,False
+TOI-4600 c,TOI-4600,False,False
+HD 238914 b,HD 238914,False,False
+EPIC 248847494 b,EPIC 248847494,False,False
+Kepler-56 d,Kepler-56,False,False
