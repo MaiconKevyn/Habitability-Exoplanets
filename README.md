@@ -9,6 +9,18 @@ and not a life-detection model. Its output should be read as a transparent
 follow-up ranking based on public catalog data, observability proxies,
 measurement uncertainty, data quality, and documented limitations.
 
+## Scientific Direction
+
+The intended scientific contribution is not another general exoplanet catalog.
+The project is being developed as an uncertainty-aware and data-quality-aware
+framework for prioritizing potentially temperate M/K-dwarf exoplanets for
+atmospheric and astrobiological follow-up.
+
+The publication-oriented roadmap is saved in
+[`SCIENTIFIC_PLAN.md`](SCIENTIFIC_PLAN.md). It defines the core scientific
+question, intended novelty, experiments, ablations, ranking-disagreement
+analysis, and paper structure.
+
 ## What This Repository Delivers
 
 - Installable package: `astrobio_targets`
@@ -22,6 +34,9 @@ measurement uncertainty, data quality, and documented limitations.
 - Physical, observability, data-quality, uncertainty, and ranking metrics
 - Weak-label ML baseline reports and feature-importance summaries
 - Streamlit dashboard for local exploration
+- Next.js frontend for professional public-facing exploration
+- Frontend-ready JSON artifacts and manifest under `frontend/public/data/`
+- Publication-oriented scientific plan in `SCIENTIFIC_PLAN.md`
 - Documentation, dataset card, release notes, figures, and preprint draft
 
 Legacy exploratory scripts remain in `src/data_loader.py`, `src/visualizations.py`,
@@ -56,6 +71,7 @@ explainable ranking + uncertainty intervals
         +--> reports and figures
         +--> ML baseline comparison
         +--> Streamlit dashboard
+        +--> frontend JSON + Next.js app
         +--> preprint draft
 ```
 
@@ -88,6 +104,9 @@ make explain
 make report
 make reproduce
 make app
+make frontend-data
+make frontend-dev
+make frontend-build
 ```
 
 CLI equivalents:
@@ -110,6 +129,11 @@ network unless `--force` is passed.
 
 `make reproduce` rebuilds validation, features, ranking, ML baseline reports,
 explainability, figures, docs, and the paper draft from cached/raw source data.
+
+`make frontend-data` exports `reports/ranked_targets_v0.1.csv` into
+browser-ready JSON and a manifest. `make frontend-dev` starts the Next.js app
+after regenerating those artifacts. `make frontend-build` regenerates the
+artifacts and runs the production Next.js build.
 
 ## Main Outputs
 
@@ -139,6 +163,9 @@ models/ml_metrics_v0.1.csv
 models/feature_importance_v0.1.csv
 data/manifests/nea_pscomppars_manifest.json
 data/manifests/final_manifest_v0.1.json
+frontend/public/data/targets_v0.1.json
+frontend/public/data/manifest.json
+SCIENTIFIC_PLAN.md
 CITATION.cff
 DATASET_CARD.md
 RELEASE_NOTES.md
@@ -179,6 +206,8 @@ It records key generated datasets, reports, figures, and checksums.
 
 ## Dashboard
 
+### Streamlit
+
 Run:
 
 ```bash
@@ -188,6 +217,27 @@ make app
 The dashboard reads the generated ranking files and does not need to download
 data during exploration. It supports filtering ranked targets, inspecting a top
 target card, plotting score relationships, and exporting the filtered table.
+
+### Professional Web UI
+
+Run:
+
+```bash
+make frontend-data
+cd frontend
+npm install
+npm run dev
+```
+
+The Next.js frontend presents the project as an astronomy-themed scientific
+explorer. It includes dataset status, a ranked target board, URL-synced filters,
+target detail cards, score decomposition, candidate funnel visualization,
+quality flags, a methodology panel, JSON export, and a lazy-loaded Three.js
+stellar map.
+
+The Python pipeline remains the source of truth. The frontend loads
+`frontend/public/data/targets_v0.1.json` and `frontend/public/data/manifest.json`
+and does not recompute the scientific ranking in the browser.
 
 ## Validation
 
@@ -204,6 +254,10 @@ The current implementation is covered by tests for:
 - explainable ranking output
 - ML dataset leakage guardrails
 - legacy PHL loaders and plots
+- frontend data export
+- frontend filtering utilities
+- Next.js production build
+- Playwright dashboard smoke checks, responsive checks, and desktop canvas check
 
 Recommended verification before publishing changes:
 
@@ -212,6 +266,12 @@ make test
 make lint
 make typecheck
 make reproduce
+./.venv/bin/python -m pytest tests/test_frontend_export.py -q
+cd frontend
+npm run lint
+npm run test:run
+npm run build
+npm run playwright
 ```
 
 ## Scientific Guardrails

@@ -16,6 +16,13 @@ ENV/
 env.bak/
 venv.bak/
 
+# Node / frontend build artifacts
+node_modules/
+.next/
+playwright-report/
+test-results/
+coverage/
+
 # IDEs and Editors
 .idea/
 .vscode/

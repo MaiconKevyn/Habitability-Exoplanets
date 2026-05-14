@@ -2,7 +2,7 @@ PYTHON ?= ./.venv/bin/python
 PIP ?= ./.venv/bin/pip
 SOURCES ?= nea
 
-.PHONY: setup test lint typecheck ingest validate features rank train explain report app reproduce
+.PHONY: setup test lint typecheck ingest validate features rank train explain report app frontend-data frontend-dev frontend-build reproduce
 
 setup:
 	$(PIP) install -e ".[dev]"
@@ -39,5 +39,14 @@ report:
 
 app:
 	$(PYTHON) -m streamlit run src/astrobio_targets/app/streamlit_app.py
+
+frontend-data:
+	$(PYTHON) scripts/export_frontend_data.py
+
+frontend-dev: frontend-data
+	cd frontend && npm run dev
+
+frontend-build: frontend-data
+	cd frontend && npm run build
 
 reproduce: ingest validate features rank train explain report
