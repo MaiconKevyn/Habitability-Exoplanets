@@ -3,7 +3,6 @@ from pathlib import Path
 import pandas as pd
 from sklearn.utils import resample
 
-
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = PROJECT_ROOT / "data"
 DEFAULT_CONFIRMED_PATH = DATA_DIR / "confirmed.csv"
@@ -42,15 +41,26 @@ def load_catalog_data(filepath=DEFAULT_CATALOG_PATH):
     _require_columns(catalog_df, ["P_HABITABLE"], "PHL exoplanet catalog")
     return catalog_df
 
-def balance_dataset(df, target_col='P_HABITABLE', random_state=12345):
+
+def balance_dataset(df, target_col="P_HABITABLE", random_state=12345):
     _require_columns(df, [target_col], "dataset to balance")
 
     no = df[df[target_col] == 0]
     yes_cons = df[df[target_col] == 1]
     yes_opti = df[df[target_col] == 2]
-    
-    yes_cons_oversampled = resample(yes_cons, replace=True, n_samples=len(no), random_state=random_state)
-    yes_opti_oversampled = resample(yes_opti, replace=True, n_samples=len(no), random_state=random_state)
-    
+
+    yes_cons_oversampled = resample(
+        yes_cons,
+        replace=True,
+        n_samples=len(no),
+        random_state=random_state,
+    )
+    yes_opti_oversampled = resample(
+        yes_opti,
+        replace=True,
+        n_samples=len(no),
+        random_state=random_state,
+    )
+
     oversampled = pd.concat([no, yes_cons_oversampled, yes_opti_oversampled])
     return oversampled

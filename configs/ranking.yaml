@@ -1,0 +1,6 @@
+ranking:
+  weights:
+    physical: 0.40
+    observability: 0.30
+    quality: 0.20
+    uncertainty: 0.10

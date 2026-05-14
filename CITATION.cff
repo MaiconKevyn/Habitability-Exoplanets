@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, cite the repository and the NASA Exoplanet Archive."
+title: "AstroBio Target Intelligence"
+version: "0.1.0"
+date-released: "2026-05-12"
+authors:
+  - family-names: "AstroBio Target Intelligence contributors"

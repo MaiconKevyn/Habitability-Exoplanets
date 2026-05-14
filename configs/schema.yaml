@@ -1,0 +1,28 @@
+schema_version: "0.1"
+tables:
+  pscomppars:
+    required_columns:
+      - pl_name
+      - hostname
+      - discoverymethod
+      - disc_year
+      - pl_orbper
+      - pl_orbsmax
+      - pl_rade
+      - pl_bmasse
+      - pl_orbeccen
+      - pl_insol
+      - pl_eqt
+      - st_spectype
+      - st_teff
+      - st_rad
+      - st_mass
+      - st_lum
+      - rastr
+      - ra
+      - decstr
+      - dec
+      - sy_dist
+      - sy_vmag
+      - sy_jmag
+      - sy_kmag

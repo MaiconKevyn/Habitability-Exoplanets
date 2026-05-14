@@ -1,0 +1,12 @@
+candidate_filters:
+  stellar_classes: ["K", "M"]
+  stellar_teff_k:
+    k_min: 3900
+    k_max: 5300
+    m_min: 2400
+    m_max: 3900
+  temperate_screen:
+    optimistic_flux_min: 0.25
+    optimistic_flux_max: 2.20
+    conservative_flux_min: 0.35
+    conservative_flux_max: 1.80

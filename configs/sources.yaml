@@ -1,0 +1,9 @@
+sources:
+  nea_pscomppars:
+    source: NASA Exoplanet Archive
+    endpoint: https://exoplanetarchive.ipac.caltech.edu/TAP
+    table: pscomppars
+    query: queries/nea_pscomppars.sql
+    raw_dir: data/raw/nea
+    manifest: data/manifests/nea_pscomppars_manifest.json
+    schema_version: "0.1"
